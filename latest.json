@@ -1,10 +1,10 @@
 {
     "has_update":  true,
-    "version":  "0.12.26",
-    "download_url":  "https://github.com/luming202666/ookihub-releases/releases/download/v0.12.26/OOKiHub-v0.12.26.zip",
+    "version":  "0.13.0",
+    "download_url":  "https://github.com/luming202666/ookihub-releases/releases/download/v0.13.0/OOKiHub-v0.13.0.zip",
     "fallback_download_url":  "",
-    "file_size":  167426203,
-    "release_notes":  "# OOKiHub 鹿蹊创作台 v0.12.26\n\n## 产物\n\n| 项 | 值 |\n|---|---|\n| 文件 | `OOKiHub-v0.12.26.zip` |\n| 体积 | 159.7 MB (167426203 bytes) |\n| SHA256 | `3aede6de7a8a74a335e0fc0d67bfbcca54147d6437eea1665061ed28bcabecfc` |\n| 构建时间 | 12/26/2026 11:26:34 |\n| 载荷 | data/app.so（AOT release） @ 12/26/2026 11:26:11 |\n\n## 安装\n\n1. 解压到 **`D:\\Program Files\\OOKiHub\\`**（请勿装到 C 盘）\n2. 运行 `OOKiHub.exe`\n3. 首次启动会进入引导/登录页；可直接「先本地使用，暂不登录」\n\n## 发布前已校验\n\n- 顶层 DLL 数 = 123（v0.8.1 基线）\n- `cnativeapi.dll` 存在\n- 载荷文件（release 为 data/app.so，debug 为 kernel_blob.bin）时间戳与本次构建一致\n- 工程台插件已随包分发（`assets/plugins/ooki.engineering`）\n\n## 分发\n\n1. 把 `OOKiHub-v0.12.26.zip` 上传到发布渠道（GitHub Releases / Gitee / 对象存储直链）。\n2. 运行 `docs/fork/gen-latest-json.ps1` 生成 `latest.json` 并一并上传。\n3. 把客户端 `lib/shared/providers/update_providers.dart` 的 `kOokiLatestJsonUrl` 指向该 json 的直链\n   —— 「检查更新」按钮会自动出现（P096/P097）。",
-    "sha256":  "3aede6de7a8a74a335e0fc0d67bfbcca54147d6437eea1665061ed28bcabecfc",
-    "published_at":  "2026-12-26T03:34:36Z"
+    "file_size":  167774930,
+    "release_notes":  "# OOKiHub 鹿蹊创作台 v0.13.0\n\n## 本次更新\n\n- **品牌统一**：全站界面、包名与内部标识统一为 OOKiHub / Ook，不再出现别家产品的名称。\n- **人物小传**：一本书只有一篇，按「主角 / 重要配角 / 主要反派 / 其他人物」固定格式写整本书的人物介绍；角色卡仍是一人一档。\n- **真实余额**：左下角与「用量」显示 OOKiAPI 后台的真实余额（¥3.29）。\n- **作品概览字体**：统一品牌默认字体，中文不再是宋体，数字、英文与其它页面保持一致。\n- **统一四栏选择器**：Bot → Agent → Skill → 详情，支持折叠分组、级联过滤与「不勾选」。\n- **Bot / Agent 分组**：Bot 五组、专家团七类、节点上传表单统一。\n- **首页创作 Tab**：小说 / 短剧 / 图像 / 视频 自动切换对应的 Bot。\n- **技能广场**：搜索移到 Tab 行；没有内容的分组自动隐藏；已装技能优先显示中文名（如「视频抽帧分析｜漫剧复拍镜头表」）。\n- **开书台**：按内容类型给默认技能；「开始执行」由用户点击触发；「设定集」更名为「开书台」。\n- **技能编辑**：分类点开新的四栏选择框；封面支持多图上传（推荐 16:9，≤2M）。\n- **我的技能**：只展示当前用户自己上传的技能。\n\n## 安装\n\n1. 解压覆盖到 `D:\\Program Files\\OOKiHub\\`（请勿装在 C 盘）。\n2. 运行 `OOKiHub.exe`。\n3. 压缩包大小 160 MB（167774930 bytes）；SHA256 `15c20422410a52b0f957b43515e4751beaa7301e9547b3cb8584ec48a351c89d`。",
+    "sha256":  "15c20422410a52b0f957b43515e4751beaa7301e9547b3cb8584ec48a351c89d",
+    "published_at":  "2026-12-26T06:15:14Z"
 }
