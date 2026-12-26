@@ -1,10 +1,10 @@
 {
     "has_update":  true,
-    "version":  "0.13.0",
-    "download_url":  "https://github.com/luming202666/ookihub-releases/releases/download/v0.13.0/OOKiHub-v0.13.0.zip",
+    "version":  "0.13.1",
+    "download_url":  "https://github.com/luming202666/ookihub-releases/releases/download/v0.13.1/OOKiHub-v0.13.1.zip",
     "fallback_download_url":  "",
-    "file_size":  167774930,
-    "release_notes":  "# OOKiHub 鹿蹊创作台 v0.13.0\n\n## 本次更新\n\n- **品牌统一**：全站界面、包名与内部标识统一为 OOKiHub / Ook，不再出现别家产品的名称。\n- **人物小传**：一本书只有一篇，按「主角 / 重要配角 / 主要反派 / 其他人物」固定格式写整本书的人物介绍；角色卡仍是一人一档。\n- **真实余额**：左下角与「用量」显示 OOKiAPI 后台的真实余额（¥3.29）。\n- **作品概览字体**：统一品牌默认字体，中文不再是宋体，数字、英文与其它页面保持一致。\n- **统一四栏选择器**：Bot → Agent → Skill → 详情，支持折叠分组、级联过滤与「不勾选」。\n- **Bot / Agent 分组**：Bot 五组、专家团七类、节点上传表单统一。\n- **首页创作 Tab**：小说 / 短剧 / 图像 / 视频 自动切换对应的 Bot。\n- **技能广场**：搜索移到 Tab 行；没有内容的分组自动隐藏；已装技能优先显示中文名（如「视频抽帧分析｜漫剧复拍镜头表」）。\n- **开书台**：按内容类型给默认技能；「开始执行」由用户点击触发；「设定集」更名为「开书台」。\n- **技能编辑**：分类点开新的四栏选择框；封面支持多图上传（推荐 16:9，≤2M）。\n- **我的技能**：只展示当前用户自己上传的技能。\n\n## 安装\n\n1. 解压覆盖到 `D:\\Program Files\\OOKiHub\\`（请勿装在 C 盘）。\n2. 运行 `OOKiHub.exe`。\n3. 压缩包大小 160 MB（167774930 bytes）；SHA256 `15c20422410a52b0f957b43515e4751beaa7301e9547b3cb8584ec48a351c89d`。",
-    "sha256":  "15c20422410a52b0f957b43515e4751beaa7301e9547b3cb8584ec48a351c89d",
-    "published_at":  "2026-12-26T06:15:14Z"
+    "file_size":  167831396,
+    "release_notes":  "# OOKiHub 鹿蹊创作台 v0.13.1\n\n## 本次更新\n\n- **技能作者统一**：技能市场、我的收藏、我的技能列表卡、已装技能详情页/弹窗的作者，一律显示当前登录的 OOKiAPI 用户昵称与真实头像（不再显示上游的 fody-jiang 等名称）。\n- **包名统一**：程序包名由 `ook` 改为 `ooki`。\n- **官方口径**：技能广场「平台技能」页签更名为「官方技能」。\n- 保留上一版的全部能力：统一四栏选择器、Bot 五组 / Agent 七类分组、技能 26 个内容标签、人物小传一书一篇、真实余额 ¥、开书台按内容类型给默认技能、首页按登录昵称问候。\n\n## 安装\n\n1. 解压覆盖到 `D:\\Program Files\\OOKiHub\\`（请勿装在 C 盘）。\n2. 运行 `OOKiHub.exe`。\n3. 压缩包大小 160.1 MB（167831396 bytes）；SHA256 `3a4646a4559b06eca405d1d5c0cf5922a33f967f1001d9cef635925219c885cd`。",
+    "sha256":  "3a4646a4559b06eca405d1d5c0cf5922a33f967f1001d9cef635925219c885cd",
+    "published_at":  "2026-12-26T09:39:50Z"
 }
