@@ -1,0 +1,10 @@
+{
+    "has_update":  true,
+    "version":  "0.12.26",
+    "download_url":  "https://github.com/luming202666/ookihub-releases/releases/download/v0.12.26/OOKiHub-v0.12.26.zip",
+    "fallback_download_url":  "",
+    "file_size":  188307771,
+    "release_notes":  "# OOKiHub 鹿蹊创作台 v0.12.26\n\n## 产物\n\n| 项 | 值 |\n|---|---|\n| 文件 | `OOKiHub-v0.12.26.zip` |\n| 体积 | 179.6 MB (188307771 bytes) |\n| SHA256 | `8c84a6c1469446aa76f860c72b9ebd2162ce06dfc3a3c2de5940bbffd658e27f` |\n| 构建时间 | 12/26/2026 11:26:34 |\n| 载荷 | data/app.so（AOT release） @ 12/26/2026 11:26:11 |\n\n## 安装\n\n1. 解压到 **`D:\\Program Files\\OOKiHub\\`**（请勿装到 C 盘）\n2. 运行 `OOKiHub.exe`\n3. 首次启动会进入引导/登录页；可直接「先本地使用，暂不登录」\n\n## 发布前已校验\n\n- 顶层 DLL 数 = 123（v0.8.1 基线）\n- `cnativeapi.dll` 存在\n- 载荷文件（release 为 data/app.so，debug 为 kernel_blob.bin）时间戳与本次构建一致\n- 工程台插件已随包分发（`assets/plugins/ooki.engineering`）\n\n## 分发\n\n1. 把 `OOKiHub-v0.12.26.zip` 上传到发布渠道（GitHub Releases / Gitee / 对象存储直链）。\n2. 运行 `docs/fork/gen-latest-json.ps1` 生成 `latest.json` 并一并上传。\n3. 把客户端 `lib/shared/providers/update_providers.dart` 的 `kOokiLatestJsonUrl` 指向该 json 的直链\n   —— 「检查更新」按钮会自动出现（P096/P097）。",
+    "sha256":  "8c84a6c1469446aa76f860c72b9ebd2162ce06dfc3a3c2de5940bbffd658e27f",
+    "published_at":  "2026-12-26T03:29:52Z"
+}
