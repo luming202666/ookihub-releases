@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "version": "0.12.30",
-  "download_url": "https://github.com/luming202666/ookihub-releases/releases/download/v0.12.30/OOKiHub-v0.12.30.zip",
+  "version": "0.12.31",
+  "download_url": "https://github.com/luming202666/ookihub-releases/releases/download/v0.12.31/OOKiHub-Setup-v0.12.31.exe",
   "fallback_download_url": "",
-  "file_size": 159378000,
-  "release_notes": "# OOKiHub 鹿蹊创作台 v0.12.30\n\n## 产物\n\n| 项 | 值 |\n|---|---|\n| 文件 | `OOKiHub-v0.12.30.zip` |\n| 体积 | 152 MB (159378000 bytes) |\n| SHA256 | `7b0177c21cc023e763d54204e2adaddc983a360423ea2e96bb88909094be71ba` |\n| 构建时间 | 12/30/2026 04:07:16 |\n| 载荷 | data/app.so（AOT release） @ 12/30/2026 04:06:41 |\n\n## 安装\n\n1. 解压到 **`D:\\Program Files\\OOKiHub\\`**（请勿装到 C 盘）\n2. 运行 `OOKiHub.exe`\n3. 首次启动会进入引导/登录页；可直接「先本地使用，暂不登录」\n\n## 发布前已校验\n\n- 顶层 DLL 数 = 123（v0.8.1 基线）\n- `cnativeapi.dll` 存在\n- 载荷文件（release 为 data/app.so，debug 为 kernel_blob.bin）时间戳与本次构建一致\n- 工程台插件已随包分发（`assets/plugins/ooki.engineering`）\n\n## 分发\n\n1. 把 `OOKiHub-v0.12.30.zip` 上传到发布渠道（GitHub Releases / Gitee / 对象存储直链）。\n2. 运行 `docs/fork/gen-latest-json.ps1` 生成 `latest.json` 并一并上传。\n3. 把客户端 `lib/shared/providers/update_providers.dart` 的 `kOokiLatestJsonUrl` 指向该 json 的直链\n   —— 「检查更新」按钮会自动出现（P096/P097）。",
-  "sha256": "7b0177c21cc023e763d54204e2adaddc983a360423ea2e96bb88909094be71ba",
-  "published_at": "2026-12-29T20:16:13Z"
+  "file_size": 117065343,
+  "release_notes": "# OOKiHub v0.12.31\n\nWindows 安装程序：`OOKiHub-Setup-v0.12.31.exe`（117065343 字节）\n\nSHA256：`d514ac469d49f0b5c6a926848ffc7271b51f2f9f2200915e2245629ae352c0a8`\n\n固定安装到 `D:\\Program Files\\OOKiHub\\`。",
+  "sha256": "d514ac469d49f0b5c6a926848ffc7271b51f2f9f2200915e2245629ae352c0a8",
+  "published_at": "2026-12-30T19:47:32.790640Z"
 }
