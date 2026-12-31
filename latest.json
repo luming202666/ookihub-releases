@@ -1,0 +1,46 @@
+{
+  "has_update": true,
+  "version": "0.12.31",
+  "download_url": "https://gitcode.com/luming202666/ookihub-releases/releases/download/v0.12.31/OOKiHub-Setup-v0.12.31.exe",
+  "fallback_download_url": "https://github.com/luming202666/ookihub-releases/releases/download/v0.12.31/OOKiHub-Setup-v0.12.31.exe",
+  "file_size": 113989155,
+  "release_notes": "1、修复登录后3-10分钟内界面冻结假死的BUG；\n2、修复“API 配置”分组中已输入API Key仍无法启用的问题；\n3、“开书台”七要素统一写入与回读规则：修正单项生成后内容不回显、质量检查漏掉人物小传、有待复核仍显示可开书的问题；\n4、将Bot/Agent/Skill/画布节点等详情页统一，并在详情页内可直接编辑与授权管理；\n5、将“Bot·AI员工”改为“Bot·AI编辑部”；\n6、修复Agent·专家团详情页标题栏BUG；\n7、客户端保持混淆与完整性校验，新增GitCode渠道，让下载速度更快。",
+  "changelog": {
+    "added": [
+      {
+        "zh": "将Bot/Agent/Skill/画布节点等详情页统一，并在详情页内可直接编辑与授权管理；",
+        "en": ""
+      },
+      {
+        "zh": "客户端保持混淆与完整性校验，新增GitCode渠道，让下载速度更快。",
+        "en": ""
+      }
+    ],
+    "improved": [
+      {
+        "zh": "“开书台”七要素统一写入与回读规则：修正单项生成后内容不回显、质量检查漏掉人物小传、有待复核仍显示可开书的问题；",
+        "en": ""
+      },
+      {
+        "zh": "将“Bot·AI员工”改为“Bot·AI编辑部”；",
+        "en": ""
+      }
+    ],
+    "fixed": [
+      {
+        "zh": "修复登录后3-10分钟内界面冻结假死的BUG；",
+        "en": ""
+      },
+      {
+        "zh": "修复“API 配置”分组中已输入API Key仍无法启用的问题；",
+        "en": ""
+      },
+      {
+        "zh": "修复Agent·专家团详情页标题栏BUG；",
+        "en": ""
+      }
+    ]
+  },
+  "sha256": "0f120de5988b8ed1cf9f4799badcf5422e4f5d9eddd9004d3977e63fc03f8659",
+  "published_at": "2026-12-31T18:18:52Z"
+}
